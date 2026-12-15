@@ -1,0 +1,4986 @@
+[
+  {
+    "idParameter": 1,
+    "code": "1",
+    "subcategory": "NO ESPECIFICA",
+    "description": "NO ESPECIFICA",
+    "category": "CIIU",
+    "nameActivity": "NO ESPECIFICA"
+  },
+  {
+    "idParameter": 2,
+    "code": "01124",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE HORTALIZAS DE BULBO",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 3,
+    "code": "01125",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE LEGUMBRES",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 4,
+    "code": "01126",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE FLORES Y PLANTAS ORNAMENTALES",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 5,
+    "code": "01127",
+    "subcategory": "PRODUCTIVO",
+    "description": "PRODUCCION DE SEMILLAS Y OTRAS FORMAS DE PROPAGACION DE CULTIVOS AGRICOLAS",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 6,
+    "code": "01129",
+    "subcategory": "PRODUCTIVO",
+    "description": "OTROS CULTIVOS DE HORTALIZAS LEGUMBRES Y ESPECIALIDADES HORTICOLAS Y RECOLECCIONES NCP",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 7,
+    "code": "01131",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE FRUTAS DE CAROZO",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 8,
+    "code": "01132",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE FRUTAS CITRICAS",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 9,
+    "code": "01133",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE FRUTAS DE PEPITA",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 10,
+    "code": "01134",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE FRUTAS SECAS",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 11,
+    "code": "01135",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVOS DE PLANTAS PARA BEBIDAS Y ESTIMULANTES",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 12,
+    "code": "01136",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE ESPECIAS Y DE PLANTAS AROMATICAS Y MEDICINALES",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 13,
+    "code": "01139",
+    "subcategory": "PRODUCTIVO",
+    "description": "OTRAS FRUTAS CULTIVADAS NCP",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 14,
+    "code": "01211",
+    "subcategory": "PRODUCTIVO",
+    "description": "CRIA DE GANADO VACUNO",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 15,
+    "code": "01212",
+    "subcategory": "PRODUCTIVO",
+    "description": "CRIA DE GANADO OVINO CAPRINO Y EQUINOS",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 16,
+    "code": "01213",
+    "subcategory": "PRODUCTIVO",
+    "description": "CRIA DE GANADO CAMELIDO",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 17,
+    "code": "01214",
+    "subcategory": "PRODUCTIVO",
+    "description": "PRODUCCION DE LECHE CRUDA",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 18,
+    "code": "01215",
+    "subcategory": "PRODUCTIVO",
+    "description": "PRODUCCION DE LANA FIBRA PELO DE ANIMALES (ESQUILA)",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 19,
+    "code": "01221",
+    "subcategory": "PRODUCTIVO",
+    "description": "CRIA DE AVES",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 20,
+    "code": "01222",
+    "subcategory": "PRODUCTIVO",
+    "description": "CRIA DE GANADO PORCINO",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 21,
+    "code": "01223",
+    "subcategory": "PRODUCTIVO",
+    "description": "PRODUCCION DE HUEVOS",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 22,
+    "code": "01224",
+    "subcategory": "PRODUCTIVO",
+    "description": "APICULTURA",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 23,
+    "code": "01229",
+    "subcategory": "PRODUCTIVO",
+    "description": "CRIA DE ANIMALES Y OBTENCION DE PRODUCTOS DE ORIGEN ANIMAL NCP",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 24,
+    "code": "01300",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVOS DE PRODUCTOS AGRICOLAS EN COMBINACION CON LA CRIA DE ANIMALES (EXPLOTACION MIXTA)",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 25,
+    "code": "01401",
+    "subcategory": "PRODUCTIVO",
+    "description": "ACTIVIDADES DE SERVICIOS AGRICOLAS",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 26,
+    "code": "01402",
+    "subcategory": "PRODUCTIVO",
+    "description": "ACTIVIDADES DE SERVICIOS GANADEROS EXCEPTO LAS ACTIVIDADES VETERINARIAS",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 27,
+    "code": "02001",
+    "subcategory": "PRODUCTIVO",
+    "description": "CAZA Y CAPTURA DE ANIMALES VIVOS Y REPOBLACION DE ANIMALES DE CAZA Y SERVICIOS CONEXOS",
+    "category": "CIIU",
+    "nameActivity": "CAZA SILVICULTURA Y PESCA"
+  },
+  {
+    "idParameter": 28,
+    "code": "02002",
+    "subcategory": "PRODUCTIVO",
+    "description": "SERVICIOS PARA LA CAZA",
+    "category": "CIIU",
+    "nameActivity": "CAZA SILVICULTURA Y PESCA"
+  },
+  {
+    "idParameter": 29,
+    "code": "03001",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE PRODUCTOS FORESTALES DE BOSQUES CULTIVADOS",
+    "category": "CIIU",
+    "nameActivity": "CAZA SILVICULTURA Y PESCA"
+  },
+  {
+    "idParameter": 30,
+    "code": "03002",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE PRODUCTOS FORESTALES DE BOSQUES NATIVOS",
+    "category": "CIIU",
+    "nameActivity": "CAZA SILVICULTURA Y PESCA"
+  },
+  {
+    "idParameter": 31,
+    "code": "03003",
+    "subcategory": "PRODUCTIVO",
+    "description": "RECOLECCION DE PRODUCTOS FORESTALES SILVESTRES",
+    "category": "CIIU",
+    "nameActivity": "CAZA SILVICULTURA Y PESCA"
+  },
+  {
+    "idParameter": 32,
+    "code": "03004",
+    "subcategory": "PRODUCTIVO",
+    "description": "SERVICIOS FORESTALES DE EXTRACCION DE MADERA",
+    "category": "CIIU",
+    "nameActivity": "CAZA SILVICULTURA Y PESCA"
+  },
+  {
+    "idParameter": 33,
+    "code": "03009",
+    "subcategory": "PRODUCTIVO",
+    "description": "OTROS SERVICIOS FORESTALES",
+    "category": "CIIU",
+    "nameActivity": "CAZA SILVICULTURA Y PESCA"
+  },
+  {
+    "idParameter": 34,
+    "code": "05001",
+    "subcategory": "PRODUCTIVO",
+    "description": "PESCA LACUSTRE",
+    "category": "CIIU",
+    "nameActivity": "CAZA SILVICULTURA Y PESCA"
+  },
+  {
+    "idParameter": 35,
+    "code": "05002",
+    "subcategory": "PRODUCTIVO",
+    "description": "PESCA FLUVIAL",
+    "category": "CIIU",
+    "nameActivity": "CAZA SILVICULTURA Y PESCA"
+  },
+  {
+    "idParameter": 36,
+    "code": "05003",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXPLOTACION DE CRIADEROS DE PECES Y GRANJAS PISCICOLAS",
+    "category": "CIIU",
+    "nameActivity": "CAZA SILVICULTURA Y PESCA"
+  },
+  {
+    "idParameter": 37,
+    "code": "05004",
+    "subcategory": "PRODUCTIVO",
+    "description": "ACTIVIDADES DE SERVICIOS RELACIONADAS CON LA PESCA",
+    "category": "CIIU",
+    "nameActivity": "CAZA SILVICULTURA Y PESCA"
+  },
+  {
+    "idParameter": 38,
+    "code": "11100",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE PETROLEO CRUDO Y GAS NATURAL                                                                         ",
+    "category": "CIIU",
+    "nameActivity": "EXTRACCION DE PETROLEO CRUDO Y GAS NATURAL"
+  },
+  {
+    "idParameter": 39,
+    "code": "11200",
+    "subcategory": "PRODUCTIVO",
+    "description": "ACTIVIDADES DE SERVICIOS RELACIONADAS CON LA EXTRACCION DE PETROLEO Y GAS EXCEPTO LAS ACTIVIDADES DE PROSPECCION   ",
+    "category": "CIIU",
+    "nameActivity": "EXTRACCION DE PETROLEO CRUDO Y GAS NATURAL"
+  },
+  {
+    "idParameter": 40,
+    "code": "10100",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION Y AGLOMERACION DE CARBON DE PIEDRA",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 41,
+    "code": "10200",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION Y AGLOMERACION DE LIGNITO",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 42,
+    "code": "10300",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION Y AGLOMERACION DE TURBA",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 43,
+    "code": "12000",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE MINERALES DE URANIO Y TORIO",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 44,
+    "code": "13100",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE MINERALES DE HIERRO",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 45,
+    "code": "13201",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE MINERALES METALICOS NO FERROSOS EXCEPTO LOS MINERALES DE URANIO Y TORIO",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 46,
+    "code": "13202",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE METALES PRECIOSOS",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 47,
+    "code": "14101",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE PIEDRAS",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 48,
+    "code": "14102",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE ARENAS",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 49,
+    "code": "14103",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE ARCILLA",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 50,
+    "code": "14104",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE PIEDRAS ORNAMENTALES",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 51,
+    "code": "14211",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE MINERALES PARA LA FABRICACION DE ABONOS",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 52,
+    "code": "14212",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE MINERALES PARA LA FABRICACION DE PRODUCTOS QUIMICOS",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 53,
+    "code": "14220",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCION DE SAL",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 54,
+    "code": "14290",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXPLOTACION DE OTRAS MINAS Y CANTERAS NCP",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 55,
+    "code": "15111",
+    "subcategory": "PRODUCTIVO",
+    "description": "MATANZA DE GANADO BOVINO Y PROCESAMIENTO DE SU CARNE",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 56,
+    "code": "15112",
+    "subcategory": "PRODUCTIVO",
+    "description": "PRODUCCION Y PROCESAMIENTO DE CARNE DE AVES DE CORRAL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 57,
+    "code": "15113",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE FIAMBRES Y EMBUTIDOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 58,
+    "code": "15114",
+    "subcategory": "PRODUCTIVO",
+    "description": "MATANZA DE GANADO EXCEPTO EL BOVINO Y PROCESAMIENTO DE SU CARNE",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 59,
+    "code": "15119",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE SUBPRODUCTOS CARNICOS NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 60,
+    "code": "15120",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION Y CONSERVACION DE PESCADO Y PRODUCTOS DE PESCADO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 61,
+    "code": "15131",
+    "subcategory": "PRODUCTIVO",
+    "description": "PREPARACION DE CONSERVAS DE FRUTAS HORTALIZAS Y LEGUMBRES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 62,
+    "code": "15132",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE JUGOS NATURALES Y SUS CONCENTRADOS DE FRUTAS HORTALIZAS Y LEGUMBRES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 63,
+    "code": "15133",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE PULPAS JALEAS DULCES Y MERMELADAS OBTENIDOS POR COCCION",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 64,
+    "code": "15134",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION Y PREPARACION DE FRUTAS HORTALIZAS Y LEGUMBRES DESHIDRATADAS O DESECADAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 65,
+    "code": "15141",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE ACEITES Y GRASAS VEGETALES SIN REFINAR Y SUBPRODUCTOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 66,
+    "code": "15142",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE ACEITES Y GRASAS VEGETALES REFINADAS Y SUBPRODUCTOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 67,
+    "code": "15143",
+    "subcategory": "PRODUCTIVO",
+    "description": "PREPARACION DE TORTAS Y PRODUCCION DE HARINAS Y PRODUCTOS RESIDUALES DE LA PRODUCCION DE ACEITE",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 68,
+    "code": "15201",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE LECHES Y PRODUCTOS LACTEOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 69,
+    "code": "15202",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE HELADOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 70,
+    "code": "15203",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE QUESOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 71,
+    "code": "15311",
+    "subcategory": "PRODUCTIVO",
+    "description": "PREPARACION Y MOLIENDA DE TRIGO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 72,
+    "code": "15312",
+    "subcategory": "PRODUCTIVO",
+    "description": "PREPARACION DE ARROZ",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 73,
+    "code": "15313",
+    "subcategory": "PRODUCTIVO",
+    "description": "PREPARACION Y MOLIENDA DE OTROS CEREALES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 74,
+    "code": "15314",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE ALIMENTOS MEDIANTE EL TOSTADO O INSUFLACION DE GRANOS DE CEREALES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 75,
+    "code": "15320",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE ALIMENTOS Y PRODUCTOS DERIVADOS DEL ALMIDON",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 76,
+    "code": "15330",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE ALIMENTOS PREPARADOS PARA ANIMALES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 77,
+    "code": "15411",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE PAN",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 78,
+    "code": "15412",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE GALLETAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 79,
+    "code": "15419",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE OTROS PRODUCTOS DE PANADERIA Y PASTELERIA NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 80,
+    "code": "15420",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE AZUCAR",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 81,
+    "code": "15431",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE CACAO Y PRODUCTOS DE CACAO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 82,
+    "code": "15432",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE CHOCOLATES Y PRODUCTOS DE CHOCOLATE",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 83,
+    "code": "15433",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE PRODUCTOS DE CONFITERIA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 84,
+    "code": "15441",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE PASTAS ALIMENTICIAS SECAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 85,
+    "code": "15442",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE PASTAS RELLENAS COCIDAS O SIN COCER Y OTROS PRODUCTOS SIMILARES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 86,
+    "code": "15491",
+    "subcategory": "PRODUCTIVO",
+    "description": "TOSTADO TORRADO Y MOLIENDA DE CAFE",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 87,
+    "code": "15492",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE TE HIERBAS AROMATICAS Y ESPECIAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 88,
+    "code": "15499",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE PRODUCTOS ALIMENTICIOS NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 89,
+    "code": "15511",
+    "subcategory": "PRODUCTIVO",
+    "description": "DESTILACION DE ALCOHOL ETILICO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 90,
+    "code": "15512",
+    "subcategory": "PRODUCTIVO",
+    "description": "DESTILACION RECTIFICACION Y MEZCLAS DE BEBIDAS ESPIRITUOSAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 91,
+    "code": "15521",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE VINOS BEBIDAS FERMENTADAS PERO NO DESTILADAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 92,
+    "code": "15530",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE BEBIDAS MALTEADAS Y DE MALTA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 93,
+    "code": "15541",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE BEBIDAS GASEOSAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 94,
+    "code": "15542",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE AGUAS MINERALES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 95,
+    "code": "15543",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE HIELO Y OTRAS BEBIDAS NO ALCOHOLICAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 96,
+    "code": "16000",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE PRODUCTOS DE TABACO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 97,
+    "code": "17111",
+    "subcategory": "PRODUCTIVO",
+    "description": "PREPARACION CARDADO Y PEINADO DE FIBRAS TEXTILES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 98,
+    "code": "17112",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE HILADOS E HILOS PARA TEJIDO Y COSTURA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 99,
+    "code": "17113",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE TEJIDOS DE FIBRAS TEXTILES INCLUSO SUS MEZCLAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 100,
+    "code": "17120",
+    "subcategory": "PRODUCTIVO",
+    "description": "ACABADO DE PRODUCTOS TEXTILES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 101,
+    "code": "17210",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ARTICULOS CONFECCIONADOS DE MATERIALES TEXTILES EXCEPTO PRENDAS DE VESTIR",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 102,
+    "code": "17220",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE TAPICES Y ALFOMBRAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 103,
+    "code": "17230",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE CUERDAS CORDELES BRAMANTES Y REDES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 104,
+    "code": "17290",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE OTROS PRODUCTOS TEXTILES NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 105,
+    "code": "17301",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MEDIAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 106,
+    "code": "17302",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE CHOMPAS Y ARTICULOS SIMILARES DE PUNTO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 107,
+    "code": "17309",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE TEJIDOS Y ARTICULOS DE PUNTO NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 108,
+    "code": "18101",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PRENDAS DE VESTIR CONFECCIONADAS PARA HOMBRES MUJERES Y NINOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 109,
+    "code": "18102",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ROPA DE TRABAJO UNIFORMES Y GUARDAPOLVOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 110,
+    "code": "18103",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ROPA DEPORTIVA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 111,
+    "code": "18109",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PRENDAS DE VESTIR DE CUERO Y OTRAS PRENDAS NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 112,
+    "code": "18200",
+    "subcategory": "PRODUCTIVO",
+    "description": "ADOBO Y TENIDO DE PIELES; FABRICACION DE ARTICULOS DE PIEL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 113,
+    "code": "19120",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ARTICULOS DE MARROQUINERIA TALABARTERIA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 114,
+    "code": "19201",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE CALZADO DE CUERO EXCEPTO ORTOPEDICO Y DE ASBESTO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 115,
+    "code": "19202",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE CALZADO DE TELA PLASTICO GOMA CAUCHO Y OTROS MATERIALES EXCEPTO CALZADO ORTOPEDICO Y DE ASBESTO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 116,
+    "code": "19203",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PARTES DE CALZADO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 117,
+    "code": "20100",
+    "subcategory": "PRODUCTIVO",
+    "description": "ASERRADO Y CEPILLADO DE MADERA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 118,
+    "code": "20210",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE HOJAS DE MADERA PARA ENCHAPADO; DE TABLEROS CONTRACHAPADOS TABLEROS LAMINADOS TABLEROS DE PARTICULAS Y OTROS TABLEROS Y PANELES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 119,
+    "code": "20220",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PARTES Y PIEZAS DE CARPINTERIA PARA EDIFICIOS Y CONSTRUCCIONES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 120,
+    "code": "20230",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE RECIPIENTES DE MADERA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 121,
+    "code": "20290",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE OTROS PRODUCTOS DE MADERA; DE ARTICULOS DE CORCHO PAJA Y MATERIALES TRENZABLES NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 122,
+    "code": "21010",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PASTA DE MADERA PAPEL Y CARTON",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 123,
+    "code": "21020",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PAPEL Y CARTON ONDULADO Y DE ENVASES DE PAPEL Y CARTON",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 124,
+    "code": "21091",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ARTICULOS DE PAPEL DE USO DOMESTICO E HIGIENICO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 125,
+    "code": "21099",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE OTROS ARTICULOS DE PAPEL Y CARTON NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 126,
+    "code": "22110",
+    "subcategory": "PRODUCTIVO",
+    "description": "EDICION DE LIBROS FOLLETOS PARTITURAS Y OTRAS PUBLICACIONES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 127,
+    "code": "22120",
+    "subcategory": "PRODUCTIVO",
+    "description": "EDICION DE PERIODICOS REVISTAS Y PUBLICACIONES PERIODICAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 128,
+    "code": "22130",
+    "subcategory": "PRODUCTIVO",
+    "description": "EDICION DE GRABACIONES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 129,
+    "code": "22190",
+    "subcategory": "PRODUCTIVO",
+    "description": "OTRAS ACTIVIDADES DE EDICION",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 130,
+    "code": "22210",
+    "subcategory": "PRODUCTIVO",
+    "description": "ACTIVIDADES DE IMPRESION",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 131,
+    "code": "22220",
+    "subcategory": "PRODUCTIVO",
+    "description": "ACTIVIDADES DE SERVICIOS RELACIONADAS CON LA IMPRESION",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 132,
+    "code": "22300",
+    "subcategory": "PRODUCTIVO",
+    "description": "REPRODUCCION DE GRABACIONES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 133,
+    "code": "23100",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PRODUCTOS DE HORNOS DE COQUE",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 134,
+    "code": "23200",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PRODUCTOS DE LA REFINACION DEL PETROLEO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 135,
+    "code": "23300",
+    "subcategory": "PRODUCTIVO",
+    "description": "ELABORACION DE COMBUSTIBLE NUCLEAR",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 136,
+    "code": "24111",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE GASES INDUSTRIALES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 137,
+    "code": "24112",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE SUSTANCIAS QUIMICAS BASICAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 138,
+    "code": "24120",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ABONOS Y COMPUESTOS DE NITROGENO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 139,
+    "code": "24130",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PLASTICOS EN FORMAS PRIMARIAS Y DE CAUCHO SINTETICO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 140,
+    "code": "24210",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PLAGUICIDAS Y OTROS PRODUCTOS QUIMICOS DE USO AGROPECUARIO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 141,
+    "code": "24220",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PINTURAS BARNICES Y PRODUCTOS DE REVESTIMIENTO SIMILARES TINTAS DE IMPRENTA Y MASILLAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 142,
+    "code": "24230",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PRODUCTOS FARMACEUTICOS SUSTANCIAS QUIMICAS MEDICINALES Y PRODUCTOS BOTANICOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 143,
+    "code": "24241",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE JABONES Y DETERGENTES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 144,
+    "code": "24242",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE COSMETICOS PERFUMES PRODUCTOS DE HIGIENE Y TOCADOR",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 145,
+    "code": "24243",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PREPARADOS PARA LIMPIAR Y PULIR",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 146,
+    "code": "24290",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE OTROS PRODUCTOS QUIMICOS NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 147,
+    "code": "24300",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE FIBRAS MANUFACTURADAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 148,
+    "code": "25110",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE CUBIERTAS Y CAMARAS DE CAUCHO; RECAUCHUTADO Y RENOVACION DE CUBIERTAS DE CAUCHO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 149,
+    "code": "25190",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE OTROS PRODUCTOS DE CAUCHO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 150,
+    "code": "25201",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ENVASES PLASTICOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 151,
+    "code": "25209",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PRODUCTOS PLASTICOS EN FORMAS BASICAS Y ARTICULOS DE PLASTICO NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 152,
+    "code": "26101",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ENVASES DE VIDRIO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 153,
+    "code": "26102",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE VIDRIO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 154,
+    "code": "26109",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PRODUCTOS DE VIDRIO NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 155,
+    "code": "26911",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ARTICULOS DE CERAMICA DE USO DOMESTICO SANITARIO Y ORNAMENTAL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 156,
+    "code": "26912",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE OTROS ARTICULOS DE CERAMICA NO REFRACTARIA PARA USO NO ESTRUCTURAL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 157,
+    "code": "26920",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PRODUCTOS DE CERAMICA REFRACTARIA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 158,
+    "code": "26930",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PRODUCTOS DE ARCILLA Y CERAMICA NO REFRACTARIAS PARA USO ESTRUCTURAL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 159,
+    "code": "26941",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE CEMENTO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 160,
+    "code": "26942",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE CAL Y YESO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 161,
+    "code": "26950",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ARTICULOS DE HORMIGON CEMENTO Y YESO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 162,
+    "code": "26960",
+    "subcategory": "PRODUCTIVO",
+    "description": "CORTE TALLADO Y ACABADO DE LA PIEDRA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 163,
+    "code": "26990",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE OTROS PRODUCTOS MINERALES NO METALICOS NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 164,
+    "code": "27100",
+    "subcategory": "PRODUCTIVO",
+    "description": "INDUSTRIAS BASICAS DE HIERRO Y ACERO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 165,
+    "code": "27201",
+    "subcategory": "PRODUCTIVO",
+    "description": "PRODUCCION DE METALES COMUNES NO FERROSOS EN FORMAS PRIMARIAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 166,
+    "code": "27202",
+    "subcategory": "PRODUCTIVO",
+    "description": "PRODUCCION DE METALES PRECIOSOS EN FORMAS PRIMARIAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 167,
+    "code": "27310",
+    "subcategory": "PRODUCTIVO",
+    "description": "FUNDICION DE HIERRO Y ACERO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 168,
+    "code": "27320",
+    "subcategory": "PRODUCTIVO",
+    "description": "FUNDICION DE METALES NO FERROSOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 169,
+    "code": "28110",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PRODUCTOS METALICOS PARA USO ESTRUCTURAL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 170,
+    "code": "28120",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE TANQUES DEPOSITOS Y RECIPIENTES DE METAL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 171,
+    "code": "28130",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE GENERADORES DE VAPOR EXCEPTO CALDERAS DE AGUA CALIENTE PARA CALEFACCION CENTRAL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 172,
+    "code": "28910",
+    "subcategory": "PRODUCTIVO",
+    "description": "FORJA PRENSADO ESTAMPADO Y LAMINADO DE METALES; PULVIMETALURGIA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 173,
+    "code": "28920",
+    "subcategory": "PRODUCTIVO",
+    "description": "TRATAMIENTO Y REVESTIMIENTO DE METALES; OBRAS DE INGENIERIA MECANICA EN GENERAL REALIZADAS A CAMBIO DE UNA RETRIBUCION O CONTRATA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 174,
+    "code": "28930",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ARTICULOS DE CUCHILLERIA HERRAMIENTAS DE MANO Y ARTICULOS DE FERRETERIA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 175,
+    "code": "28991",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ENVASES DE PRODUCTOS METALICOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 176,
+    "code": "28999",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PRODUCTOS METALICOS NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 177,
+    "code": "29110",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MOTORES Y TURBINAS EXCEPTO MOTORES PARA AERONAVES VEHICULOS AUTOMOTORES Y MOTOCICLETAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 178,
+    "code": "29120",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE BOMBAS COMPRESORES GRIFOS Y VALVULAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 179,
+    "code": "29130",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE COJINETES ENGRANAJES TRENES DE ENGRANAJES Y PIEZAS DE TRANSMISION",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 180,
+    "code": "29140",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE HORNOS; HOGARES Y QUEMADORES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 181,
+    "code": "29150",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE EQUIPO DE ELEVACION Y MANIPULACION",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 182,
+    "code": "29190",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE OTROS TIPOS DE MAQUINARIA DE USO GENERAL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 183,
+    "code": "29210",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MAQUINARIA AGROPECUARIA Y FORESTAL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 184,
+    "code": "29220",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MAQUINAS HERRAMIENTA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 185,
+    "code": "29230",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MAQUINARIA METALURGICA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 186,
+    "code": "29240",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MAQUINARIA PARA LA EXPLOTACION DE MINAS Y CANTERAS Y PARA OBRAS DE CONSTRUCCION",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 187,
+    "code": "29250",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MAQUINARIA PARA LA ELABORACION DE ALIMENTOS BEBIDAS Y TABACO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 188,
+    "code": "29260",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MAQUINARIA PARA LA ELABORACION DE PRODUCTOS TEXTILES PRENDAS DE VESTIR Y CUEROS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 189,
+    "code": "29270",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ARMAS Y MUNICIONES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 190,
+    "code": "29290",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE OTROS TIPOS DE MAQUINARIA DE USO ESPECIAL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 191,
+    "code": "29300",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE APARATOS DE USO DOMESTICO NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 192,
+    "code": "30000",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MAQUINARIA DE OFICINA CONTABILIDAD E INFORMATICA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 193,
+    "code": "31100",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MOTORES GENERADORES Y TRANSFORMADORES ELECTRICOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 194,
+    "code": "31200",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE APARATOS DE DISTRIBUCION Y CONTROL DE ENERGIA ELECTRICA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 195,
+    "code": "31300",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE HILOS Y CABLES AISLADOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 196,
+    "code": "31400",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ACUMULADORES Y DE PILAS Y BATERIAS PRIMARIAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 197,
+    "code": "31500",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE LAMPARAS ELECTRICAS Y EQUIPO DE ILUMINACION",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 198,
+    "code": "31900",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE OTROS TIPOS DE EQUIPO ELECTRICO NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 199,
+    "code": "32100",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE TUBOS VALVULAS Y DE OTROS COMPONENTES ELECTRONICOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 200,
+    "code": "32200",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE TRANSMISORES DE RADIO Y TELEVISION Y DE APARATOS PARA TELEFONIA Y TELEGRAFIA CON HILOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 201,
+    "code": "32300",
+    "subcategory": "PRODUCTIVO",
+    "description": "GRABACION Y REPRODUCCION DE SONIDO VIDEO Y PRODUCTOS CONEXOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 202,
+    "code": "33110",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE EQUIPO MEDICO Y QUIRURGICO Y DE APARATOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 203,
+    "code": "33120",
+    "subcategory": "PRODUCTIVO",
+    "description": "ORTOPEDICOS FABRICACION DE INSTRUMENTOS Y APARATOS PARA MEDIR VERIFICAR ENSAYAR NAVEGAR Y OTROS FINES EXCEPTO EL EQUIPO DE CONTROL DE PROCESOS INDUSTRIALES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 204,
+    "code": "33130",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE EQUIPO DE CONTROL DE PROCESOS INDUSTRIALES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 205,
+    "code": "33200",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE INSTRUMENTOS DE OPTICA Y EQUIPO FOTOGRAFICO",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 206,
+    "code": "33300",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE RELOJES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 207,
+    "code": "34100",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE VEHICULOS AUTOMOTORES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 208,
+    "code": "34200",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE CARROCERIAS PARA VEHICULOS AUTOMOTORES; FABRICACION DE REMOLQUES Y SEMIRREMOLQUES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 209,
+    "code": "34300",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE PARTES PIEZAS Y ACCESORIOS PARA VEHICULOS AUTOMOTORES Y SUS MOTORES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 210,
+    "code": "35110",
+    "subcategory": "PRODUCTIVO",
+    "description": "CONSTRUCCION Y REPARACION DE BUQUES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 211,
+    "code": "35120",
+    "subcategory": "PRODUCTIVO",
+    "description": "CONSTRUCCION Y REPARACION DE EMBARCACIONES DE RECREO Y DEPORTE",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 212,
+    "code": "35200",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE LOCOMOTORAS Y DE MATERIAL RODANTE PARA FERROCARRILES Y TRANVIAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 213,
+    "code": "35300",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE AERONAVES Y NAVES ESPACIALES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 214,
+    "code": "35910",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MOTOCICLETAS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 215,
+    "code": "35920",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE BICICLETAS Y DE SILLONES DE RUEDAS PARA INVALIDOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 216,
+    "code": "35990",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE OTROS TIPOS DE EQUIPO DE TRANSPORTE NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 217,
+    "code": "36101",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MUEBLES Y PARTES DE MUEBLES PRINCIPALMENTE DE MADERA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 218,
+    "code": "36102",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MUEBLES Y PARTES DE MUEBLES PRINCIPALMENTE DE METAL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 219,
+    "code": "36103",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE MUEBLES EXCEPTO LOS QUE SON PRINCIPALMENTE DE MADERA Y METALICOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 220,
+    "code": "36104",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE SOMIERES Y COLCHONES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 221,
+    "code": "36910",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE JOYAS Y ARTICULOS CONEXOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 222,
+    "code": "36920",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE INSTRUMENTOS DE MUSICA",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 223,
+    "code": "36930",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE ARTICULOS DE DEPORTE",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 224,
+    "code": "36940",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE JUEGOS Y JUGUETES",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 225,
+    "code": "36990",
+    "subcategory": "PRODUCTIVO",
+    "description": "OTRAS INDUSTRIAS MANUFACTURERAS NCP",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 226,
+    "code": "37100",
+    "subcategory": "PRODUCTIVO",
+    "description": "RECICLAMIENTO DE DESPERDICIOS Y DESECHOS METALICOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 227,
+    "code": "37200",
+    "subcategory": "PRODUCTIVO",
+    "description": "RECICLAMIENTO DE DESPERDICIOS Y DESECHOS NO METALICOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 228,
+    "code": "40101",
+    "subcategory": "PRODUCTIVO",
+    "description": "PRODUCCION DE ENERGIA HIDRAULICA",
+    "category": "CIIU",
+    "nameActivity": "PRODUCCION Y DISTRIBUCION DE ENERGIA ELECTRICA GAS Y AGUA"
+  },
+  {
+    "idParameter": 229,
+    "code": "40102",
+    "subcategory": "PRODUCTIVO",
+    "description": "PRODUCCION DE ENERGIA TERMICA CONVENCIONAL",
+    "category": "CIIU",
+    "nameActivity": "PRODUCCION Y DISTRIBUCION DE ENERGIA ELECTRICA GAS Y AGUA"
+  },
+  {
+    "idParameter": 230,
+    "code": "40103",
+    "subcategory": "PRODUCTIVO",
+    "description": "TRANSPORTE DE ENERGIA ELECTRICA",
+    "category": "CIIU",
+    "nameActivity": "PRODUCCION Y DISTRIBUCION DE ENERGIA ELECTRICA GAS Y AGUA"
+  },
+  {
+    "idParameter": 231,
+    "code": "40104",
+    "subcategory": "PRODUCTIVO",
+    "description": "DISTRIBUCION DE ENERGIA ELECTRICA",
+    "category": "CIIU",
+    "nameActivity": "PRODUCCION Y DISTRIBUCION DE ENERGIA ELECTRICA GAS Y AGUA"
+  },
+  {
+    "idParameter": 232,
+    "code": "40109",
+    "subcategory": "PRODUCTIVO",
+    "description": "PRODUCCION DE ENERGIA ELECTRICA NCP",
+    "category": "CIIU",
+    "nameActivity": "PRODUCCION Y DISTRIBUCION DE ENERGIA ELECTRICA GAS Y AGUA"
+  },
+  {
+    "idParameter": 233,
+    "code": "40201",
+    "subcategory": "PRODUCTIVO",
+    "description": "PRODUCCION DE GAS",
+    "category": "CIIU",
+    "nameActivity": "PRODUCCION Y DISTRIBUCION DE ENERGIA ELECTRICA GAS Y AGUA"
+  },
+  {
+    "idParameter": 234,
+    "code": "40202",
+    "subcategory": "PRODUCTIVO",
+    "description": "DISTRIBUCION DE COMBUSTIBLES GASEOSOS",
+    "category": "CIIU",
+    "nameActivity": "PRODUCCION Y DISTRIBUCION DE ENERGIA ELECTRICA GAS Y AGUA"
+  },
+  {
+    "idParameter": 235,
+    "code": "40300",
+    "subcategory": "PRODUCTIVO",
+    "description": "SUMINISTRO DE VAPOR Y AGUA CALIENTE",
+    "category": "CIIU",
+    "nameActivity": "PRODUCCION Y DISTRIBUCION DE ENERGIA ELECTRICA GAS Y AGUA"
+  },
+  {
+    "idParameter": 236,
+    "code": "41001",
+    "subcategory": "PRODUCTIVO",
+    "description": "CAPTACION DEPURACION Y DISTRIBUCION DE AGUA DE FUENTES SUBTERRANEAS",
+    "category": "CIIU",
+    "nameActivity": "PRODUCCION Y DISTRIBUCION DE ENERGIA ELECTRICA GAS Y AGUA"
+  },
+  {
+    "idParameter": 237,
+    "code": "45101",
+    "subcategory": "PRODUCTIVO",
+    "description": "DEMOLICION Y DERRIBO DE EDIFICIOS Y OTRAS ESTRUCTURAS                                                    ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 238,
+    "code": "45102",
+    "subcategory": "PRODUCTIVO",
+    "description": "PERFORACION EXCAVACION PRUEBAS SONDEO Y MUESTREO DE TERRENO CON FINES DE CONSTRUCCION                    ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 239,
+    "code": "45109",
+    "subcategory": "PRODUCTIVO",
+    "description": "MOVIMIENTO DE SUELOS Y PREPARACION DE TERRENO RELLENO Y DESMONTE PARA OBRAS NCP                          ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 240,
+    "code": "45201",
+    "subcategory": "PRODUCTIVO",
+    "description": "CONSTRUCCION REFORMA Y REPARACION DE EDIFICIOS                                                           ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 241,
+    "code": "45202",
+    "subcategory": "PRODUCTIVO",
+    "description": "CONSTRUCCION REFORMA Y REPARACION DE OBRAS DE INFRAESTRUCTURA DE TRANSPORTE                              ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 242,
+    "code": "45209",
+    "subcategory": "PRODUCTIVO",
+    "description": "CONSTRUCCION DE OBRAS DE INGENIERIA CIVIL NCP                                                            ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 243,
+    "code": "45301",
+    "subcategory": "PRODUCTIVO",
+    "description": "INSTALACION DE ASCENSORES MONTACARGAS Y ESCALERAS MECANICAS                                              ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 244,
+    "code": "45302",
+    "subcategory": "PRODUCTIVO",
+    "description": "INSTALACIONES Y MANTENIMIENTO ELECTRICO Y ELECTRONICOS                                                   ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 245,
+    "code": "45303",
+    "subcategory": "PRODUCTIVO",
+    "description": "INSTALACIONES DE SISTEMAS DE ACONDICIONAMIENTO DE AMBIENTES                                              ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 246,
+    "code": "45304",
+    "subcategory": "PRODUCTIVO",
+    "description": "INSTALACION DE AISLAMIENTO TERMICO ACUSTICO HIDRICO Y ANTIVIBRATORIO                                     ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 247,
+    "code": "45305",
+    "subcategory": "PRODUCTIVO",
+    "description": "INSTALACIONES DE ESTACIONES DE TELECOMUNICACIONES Y DE RADAR                                             ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 248,
+    "code": "45306",
+    "subcategory": "PRODUCTIVO",
+    "description": "INSTALACIONES DE PLOMERIA DESAGUES GAS AGUA SANITARIOS CON SUS ARTEFACTOS CONEXOS                        ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 249,
+    "code": "45307",
+    "subcategory": "PRODUCTIVO",
+    "description": "REPARACIONES RELACIONADAS CON LA INSTALACION Y ACONDICIONAMIENTO DE EDIFICIOS Y OBRAS DE INGENIERIA CIVIL",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 250,
+    "code": "45401",
+    "subcategory": "PRODUCTIVO",
+    "description": "INSTALACIONES DE CARPINTERIA HERRERIA DE OBRA ARTISTICA                                                  ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 251,
+    "code": "45402",
+    "subcategory": "PRODUCTIVO",
+    "description": "TRABAJOS DE REVESTIMIENTO PULIMENTO DE PAREDES Y PISOS                                                   ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 252,
+    "code": "45403",
+    "subcategory": "PRODUCTIVO",
+    "description": "COLOCACION DE VIDRIOS Y CRISTALES EN OBRA                                                                ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 253,
+    "code": "45404",
+    "subcategory": "PRODUCTIVO",
+    "description": "PINTURA Y TRABAJOS DE DECORACION                                                                         ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 254,
+    "code": "45405",
+    "subcategory": "PRODUCTIVO",
+    "description": "TRABAJOS DE REPARACION RELACIONADAS CON LA TERMINACION DE EDIFICIOS                                      ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 255,
+    "code": "45409",
+    "subcategory": "PRODUCTIVO",
+    "description": "OTROS TRABAJOS DE TERMINACION DE EDIFICIOS NCP                                                           ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 256,
+    "code": "45500",
+    "subcategory": "PRODUCTIVO",
+    "description": "ALQUILER DE EQUIPO DE CONSTRUCCION Y DEMOLICION DOTADO DE OPERARIOS                                      ",
+    "category": "CIIU",
+    "nameActivity": "CONSTRUCCION"
+  },
+  {
+    "idParameter": 257,
+    "code": "50101",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA DE VEHICULOS AUTOMOTORES NUEVOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 258,
+    "code": "50102",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA DE VEHICULOS AUTOMOTORES USADOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 259,
+    "code": "50201",
+    "subcategory": "COMERCIAL",
+    "description": "MANTENIMIENTO Y REPARACION DEL MOTOR; MECANICA INTEGRAL",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 260,
+    "code": "50202",
+    "subcategory": "COMERCIAL",
+    "description": "LAVADO DE AUTOMOTORES AUTOMATICO Y MANUAL",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 261,
+    "code": "50203",
+    "subcategory": "COMERCIAL",
+    "description": "REPARACION DE CAMARAS DE CUBIERTAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 262,
+    "code": "50204",
+    "subcategory": "COMERCIAL",
+    "description": "TAPIZADO Y RETAPIZADO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 263,
+    "code": "50205",
+    "subcategory": "COMERCIAL",
+    "description": "REPARACIONES ELECTRICAS DEL TABLERO E INSTRUMENTAL",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 264,
+    "code": "50206",
+    "subcategory": "COMERCIAL",
+    "description": "REPARACION COLOCACION Y PINTADO DE CARROCERIAS; GUARDABARROS Y PROTECCIONESEXTERIORES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 265,
+    "code": "50209",
+    "subcategory": "COMERCIAL",
+    "description": "MANTENIMIENTO Y REPARACION DE VEHICULOS NCP",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 266,
+    "code": "50300",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA DE PARTES PIEZAS Y ACCESORIOS DE VEHICULOS AUTOMOTORES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 267,
+    "code": "50401",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA DE MOTOCICLETAS Y DE SUS PARTES PIEZAS Y ACCESORIOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 268,
+    "code": "50402",
+    "subcategory": "COMERCIAL",
+    "description": "MANTENIMIENTO Y REPARACION DE MOTOCICLETAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 269,
+    "code": "50501",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE COMBUSTIBLE PARA AUTOMOTORES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 270,
+    "code": "50502",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE LUBRICANTES GRASAS Y REFRIGERANTES PARA AUTOMOTORES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 271,
+    "code": "51101",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE INTERMEDIARIOS EN COMISION O CONSIGNACION DE PRODUCTOSAGRICOLAS Y PECUARIOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 272,
+    "code": "51102",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE INTERMEDIARIOS EN COMISION O CONSIGNACION DE CAFÉ",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 273,
+    "code": "51103",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE INTERMEDIARIOS EN COMISION O CONSIGNACION DE ALIMENTOSBEBIDAS Y TABACO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 274,
+    "code": "51104",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE INTERMEDIARIOS EN COMISION O CONSIGNACION DE PRODUCTOSTEXTILES PRENDAS DE VESTIR CALZADO EXCEPTO EL ORTOPEDICO ARTICULOS DE MARROQUINERIA PARAGUAS Y SIMILARES Y PRODUCTOS D",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 275,
+    "code": "51105",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE INTERMEDIARIOS EN COMISION O CONSIGNACION DE MADERA YMATERIALES PARA LA CONSTRUCCION",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 276,
+    "code": "51106",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE INTERMEDIARIOS EN COMISION O CONSIGNACION DE PRODUCTOSFARMACEUTICOS MEDICINALES Y COSMETICOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 277,
+    "code": "51107",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE INTERMEDIARIOS EN COMISION O CONSIGNACION DE MAQUINARIA EQUIPO PROFESIONAL INDUSTRIAL Y COMERCIAL",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 278,
+    "code": "51108",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE INTERMEDIARIOS EN COMISION O CONSIGNACION DE PAPEL CARTON LIBROS REVISTAS DIARIOS MATERIALES DE EMBALAJE Y ARTICULOS DE LIBRERÍA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 279,
+    "code": "51109",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE INTERMEDIARIOS EN COMISION O CONSIGNACION DE MERCADERIAS NCP",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 280,
+    "code": "51211",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE MATERIAS PRIMAS AGROPECUARIAS Y DE LA SILVICULTURA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 281,
+    "code": "51212",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ANIMALES VIVOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 282,
+    "code": "51213",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE CUEROS Y PIELES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 283,
+    "code": "51221",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR Y EMPAQUE DE FRUTAS LEGUMBRES Y HORTALIZAS FRESCAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 284,
+    "code": "51222",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE PRODUCTOS LACTEOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 285,
+    "code": "51223",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE HUEVOS ACEITES Y GRASAS COMESTIBLES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 286,
+    "code": "51224",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE CARNES ROJAS MENUDENCIAS; PRODUCTOS DE GRANJA Y EMBUTIDOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 287,
+    "code": "51225",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE PAN PRODUCTOS DE CONFITERIA PASTAS FRESCAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 288,
+    "code": "51226",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE CAFE TE CACAO Y ESPECIAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 289,
+    "code": "51227",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE BEBIDAS CIGARRILLOS Y TABACO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 290,
+    "code": "51228",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE AZUCAR DULCES CHOCOLATES GOLOSINAS Y OTROS EXCEPTO CIGARRILLOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 291,
+    "code": "51229",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE PRODUCTOS ALIMENTICIOS NCP",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 292,
+    "code": "51311",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE PRODUCTOS TEXTILES EXCEPTO PRENDAS DE VESTIR",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 293,
+    "code": "51312",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE CONFECCIONES PARA EL HOGAR",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 294,
+    "code": "51313",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE PRENDAS Y ACCESORIOS DE VESTIR",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 295,
+    "code": "51314",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE CALZADO EXCEPTO EL ORTOPEDICO ARTICULOS DE MARROQUINERIA Y SIMILARES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 296,
+    "code": "51315",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ARTICULOS DE CUERO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 297,
+    "code": "51321",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE LIBROS Y REVISTAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 298,
+    "code": "51322",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE PERIODICOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 299,
+    "code": "51329",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE PAPEL CARTON MATERIALES DE EMBALAJE Y ARTICULOS DE LIBRERIA NCP",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 300,
+    "code": "51331",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE MUEBLES ARTICULOS DE MIMBRE Y CORCHO; COLCHONES Y SOMIERES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 301,
+    "code": "51332",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ARTICULOS DE ILUMINACION",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 302,
+    "code": "51333",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ARTICULOS DE BAZAR Y MENAJE",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 303,
+    "code": "51334",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ARTEFACTOS PARA EL HOGAR ELECTRICOS A GAS KEROSENE U OTROS COMBUSTIBLES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 304,
+    "code": "51335",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE INSTRUMENTOS MUSICALES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 305,
+    "code": "51336",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE EQUIPOS DE SONIDO CASETES DE AUDIO Y VIDEO Y DISCOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 306,
+    "code": "51339",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ARTICULOS PARA EL HOGAR NCP",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 307,
+    "code": "51341",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE PRODUCTOS FARMACEUTICOS Y MEDICINALES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 308,
+    "code": "51342",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE PRODUCTOS DE PERFUMERIA Y DE BELLEZA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 309,
+    "code": "51343",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE INSTRUMENTAL MEDICO Y ODONTOLOGICO Y OTROS ARTICULOS ORTOPEDICOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 310,
+    "code": "51344",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE PRODUCTOS VETERINARIOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 311,
+    "code": "51351",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ARTICULOS DE OPTICA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 312,
+    "code": "51352",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ARTICULOS DE FOTOGRAFIA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 313,
+    "code": "51353",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ARTICULOS DE RELOJERIA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 314,
+    "code": "51354",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ARTICULOS DE JOYERIA Y FANTASIAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 315,
+    "code": "51391",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE MATERIALES Y PRODUCTOS DE LIMPIEZA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 316,
+    "code": "51392",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE JUGUETES Y ARTICULOS DE COTILLON",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 317,
+    "code": "51393",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ARTICULOS DE ESPARCIMIENTO Y DEPORTES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 318,
+    "code": "51394",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE BICICLETAS Y RODADOS SIMILARES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 319,
+    "code": "51395",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE PAPELES PARA PARED REVESTIMIENTOS Y ALFOMBRAS PARA PISOS Y ARTICULOS SIMILARES PARA LA DECORACION",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 320,
+    "code": "51396",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ARTICULOS ARTESANALES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 321,
+    "code": "51399",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ARTICULOS DE USO DOMESTICO Y/O PERSONAL NCP",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 322,
+    "code": "51411",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE COMBUSTIBLES Y LUBRICANTES PARA AUTOMOTORES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 323,
+    "code": "51412",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE COMBUSTIBLES Y LUBRICANTES EXCEPTO PARA AUTOMOTORES: GAS EN GARRAFAS LENA Y CARBON",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 324,
+    "code": "51420",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE METALES Y MINERALES METALIFEROS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 325,
+    "code": "51431",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE MATERIALES DE CONSTRUCCION",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 326,
+    "code": "51432",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE MADERA SIN DESBASTAR Y PRODUCTOS PRIMARIOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 327,
+    "code": "51433",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE ARTICULOS DE FERRETERIA FONTANERIA Y CALEFACCION",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 328,
+    "code": "51434",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE PINTURA Y PRODUCTOS CONEXOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 329,
+    "code": "51435",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE CRISTALES ESPEJOS Y MAMPARAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 330,
+    "code": "51491",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE PRODUCTOS QUIMICOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 331,
+    "code": "51492",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE DESPERDICIOS Y DESECHOS METALICOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 332,
+    "code": "51493",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE DESPERDICIOS Y DESECHOS NO METALICOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 333,
+    "code": "51499",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE OTROS PRODUCTOS INTERMEDIOS NCP",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 334,
+    "code": "51501",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE MAQUINAS EQUIPOS E IMPLEMENTOS DE USO AGROPECUARIO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 335,
+    "code": "51502",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE MAQUINAS EQUIPOS E IMPLEMENTOS DE USO EN LA MINERIA.",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 336,
+    "code": "51503",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE MAQUINAS EQUIPOS E IMPLEMENTOS DE USO EN LA INDUSTRIA MANUFACTURERA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 337,
+    "code": "51504",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE MAQUINAS Y EQUIPOS DE CONSTRUCCION E INGENIERIA CIVIL",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 338,
+    "code": "51505",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE MAQUINAS EQUIPOS E IMPLEMENTOS DE USO MEDICO Y PARAMEDICO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 339,
+    "code": "51506",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE EQUIPOS INFORMATICOS Y MAQUINAS ELECTRONICAS DE ESCRIBIR Y CALCULAR",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 340,
+    "code": "51507",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE MAQUINAS Y EQUIPOS DE COMUNICACIONES CONTROL Y SEGURIDAD",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 341,
+    "code": "51509",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE MAQUINAS EQUIPOS E IMPLEMENTOS DE USO ESPECIAL NCP",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 342,
+    "code": "51900",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE OTROS PRODUCTOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 343,
+    "code": "52111",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR EN SUPERMERCADOS CON SURTIDO COMPUESTO Y PREDOMINIO DE PRODUCTOS ALIMENTICIOS BEBIDAS Y TABACO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 344,
+    "code": "52112",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR EN ALMACENES CON SURTIDO COMPUESTO Y PREDOMINIO DE PRODUCTOS ALIMENTICIOS Y BEBIDAS Y TABACO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 345,
+    "code": "52113",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR EN TIENDAS DE BARRIO CON SURTIDO COMPUESTO Y PREDOMINIO DE PRODUCTOS ALIMENTICIOS BEBIDAS Y TABACO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 346,
+    "code": "52190",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE OTROS PRODUCTOS EN ALMACENES NO ESPECIALIZADOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 347,
+    "code": "52201",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR Y EMPAQUE DE FRUTAS LEGUMBRES Y HORTALIZAS FRESCAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 348,
+    "code": "52202",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE PRODUCTOS LACTEOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 349,
+    "code": "52203",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE HUEVOS ACEITES Y GRASAS COMESTIBLES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 350,
+    "code": "52204",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE CARNES ROJAS MENUDENCIAS; PRODUCTOS DE GRANJA Y EMBUTIDOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 351,
+    "code": "52205",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE PAN PRODUCTOS DE CONFITERIA PASTAS FRESCAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 352,
+    "code": "52206",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE CAFE TE CACAO Y ESPECIAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 353,
+    "code": "52207",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE BEBIDAS CIGARRILLOS Y TABACO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 354,
+    "code": "52208",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE AZUCAR DULCES CHOCOLATES GOLOSINAS Y OTROS EXCEPTO CIGARRILLOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 355,
+    "code": "52209",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ALIMENTOS NCP EN ALMACENES ESPECIALIZADOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 356,
+    "code": "52311",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE PRODUCTOS FARMACEUTICOS Y MEDICINALES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 357,
+    "code": "52312",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE COSMETICOS ARTICULOS DE TOCADOR Y PERFUMERIA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 358,
+    "code": "52313",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ARTICULOS MEDICOS ODONTOLOGICOS Y APARATOS ORTOPEDICOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 359,
+    "code": "52314",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE PRODUCTOS VETERINARIOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 360,
+    "code": "52321",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE PRODUCTOS TEXTILES EXCEPTO PRENDAS DE VESTIR",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 361,
+    "code": "52322",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE CONFECCIONES PARA EL HOGAR",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 362,
+    "code": "52323",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE PRENDAS Y ACCESORIOS DE VESTIR",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 363,
+    "code": "52324",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE CALZADO EXCEPTO EL ORTOPEDICO ARTICULOS DE MARROQUINERIA Y SIMILARES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 364,
+    "code": "52325",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ARTICULOS DE CUERO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 365,
+    "code": "52331",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE MUEBLES ARTICULOS DE MIMBRE Y CORCHO; COLCHONES Y SOMIERS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 366,
+    "code": "52332",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ARTICULOS DE ILUMINACION",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 367,
+    "code": "52333",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ARTICULOS DE BAZAR Y MENAJE",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 368,
+    "code": "52334",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ARTEFACTOS PARA EL HOGAR ELECTRICOS A GAS KEROSENE U OTROS COMBUSTIBLES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 369,
+    "code": "52335",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE INSTRUMENTOS MUSICALES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 370,
+    "code": "52336",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE EQUIPOS DE SONIDO CASETES DE AUDIO VIDEO Y DISCOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 371,
+    "code": "52339",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ARTICULOS PARA EL HOGAR NCP",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 372,
+    "code": "52341",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE MATERIALES DE CONSTRUCCION",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 373,
+    "code": "52342",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ARTICULOS DE FERRETERIA FONTANERIA Y CALEFACCION",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 374,
+    "code": "52343",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE PINTURA Y PRODUCTOS CONEXOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 375,
+    "code": "52344",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE CRISTALES ESPEJOS Y MAMPARAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 376,
+    "code": "52351",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE LIBROS REVISTAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 377,
+    "code": "52352",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE PERIODICOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 378,
+    "code": "52359",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE PAPEL CARTON MATERIALES DE EMBALAJE Y ARTICULOS DE LIBRERIA NCP",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 379,
+    "code": "52361",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE MAQUINARIA DE OFICINA Y CONTABILIDAD",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 380,
+    "code": "52362",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE EQUIPOS INFORMATICOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 381,
+    "code": "52363",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE MAQUINAS Y EQUIPOS DE COMUNICACIONES CONTROL Y SEGURIDAD",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 382,
+    "code": "52371",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE FLORES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 383,
+    "code": "52372",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE PLANTAS SEMILLAS Y ABONOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 384,
+    "code": "52373",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ANIMALES DOMESTICOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 385,
+    "code": "52381",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ARTICULOS DE OPTICA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 386,
+    "code": "52382",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ARTICULOS DE FOTOGRAFIA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 387,
+    "code": "52383",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ARTICULOS DE RELOJERIA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 388,
+    "code": "52384",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ARTICULOS DE JOYERIA Y FANTASIAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 389,
+    "code": "52391",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE MATERIALES Y PRODUCTOS DE LIMPIEZA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 390,
+    "code": "52392",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE JUGUETES Y ARTICULOS DE COTILLON",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 391,
+    "code": "52393",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ARTICULOS DE ESPARCIMIENTO Y DEPORTES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 392,
+    "code": "52394",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE BICICLETAS Y RODADOS SIMILARES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 393,
+    "code": "52395",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE PAPELES PARA PARED REVESTIMIENTOS PARA PISOS Y ARTICULOS SIMILARES PARA LA DECORACION",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 394,
+    "code": "52396",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE ARTICULOS ARTESANALES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 395,
+    "code": "52397",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE COMBUSTIBLES SOLIDOS Y LIQUIDOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 396,
+    "code": "52398",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE COMBUSTIBLE GASEOSO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 397,
+    "code": "52399",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE OTROS PRODUCTOS EN ALMACENES ESPECIALIZADOS NCP",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 398,
+    "code": "52401",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE MUEBLES USADOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 399,
+    "code": "52402",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE LIBROS REVISTAS Y SIMILARES USADOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 400,
+    "code": "52403",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE PRENDAS DE VESTIR Y PRODUCTOS TEXTILES USADOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 401,
+    "code": "52409",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR EN ALMACENES DE ARTICULOS USADOS NCP",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 402,
+    "code": "52510",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR EN EMPRESAS DE VENTA POR CORREO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 403,
+    "code": "52520",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR EN PUESTOS DE VENTA Y MERCADOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 404,
+    "code": "52590",
+    "subcategory": "COMERCIAL",
+    "description": "OTROS TIPOS DE VENTA AL POR MENOR NO REALIZADA EN ALMACENES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 405,
+    "code": "52591",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE LOTERIAS BINGOS Y RIFAS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 406,
+    "code": "52601",
+    "subcategory": "COMERCIAL",
+    "description": "REPARACION DE CALZADOS Y ARTICULOS DE MARROQUINERIA Y OTROS ARTICULOS DE CUERO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 407,
+    "code": "52602",
+    "subcategory": "COMERCIAL",
+    "description": "REPARACION DE ARTICULOS ELECTRICOS DE USO DOMESTICO",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 408,
+    "code": "52603",
+    "subcategory": "COMERCIAL",
+    "description": "REPARACION Y TAPIZADO DE MUEBLES",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 409,
+    "code": "52604",
+    "subcategory": "COMERCIAL",
+    "description": "REPARACION DE BICICLETAS TRICICLOS Y OTROS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 410,
+    "code": "52609",
+    "subcategory": "COMERCIAL",
+    "description": "REPARACION DE EFECTOS PERSONALES Y ENSERES DOMESTICOS NCP",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 411,
+    "code": "55101",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ALOJAMIENTO EN HOTELES",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 412,
+    "code": "55102",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ALOJAMIENTO EN RESIDENCIAS",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 413,
+    "code": "55103",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ALOJAMIENTO EN HOSPEDAJES Y OTROS",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 414,
+    "code": "55104",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ALOJAMIENTO EN MOTELES",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 415,
+    "code": "55201",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE EXPENDIO DE COMIDAS EN ESTABLECIMIENTOS CON SERVICIO DE MESA Y/O EN MOSTRADOR",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 416,
+    "code": "55202",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE EXPENDIO DE COMIDAS EXCLUSIVO EN CHURRASQUERIAS",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 417,
+    "code": "55203",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE EXPENDIO DE COMIDAS EXCLUSIVO EN POLLOS BROASTER",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 418,
+    "code": "55204",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE EXPENDIO DE COMIDAS EXCLUSIVO EN PESCADO",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 419,
+    "code": "55205",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO PREPARACION Y VENTA DE COMIDAS RAPIDAS",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 420,
+    "code": "55206",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE EXPENDIO DE COMIDAS EN ESTABLECIMIENTOS FIJOS O MOVILES",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 421,
+    "code": "55209",
+    "subcategory": "SERVICIO",
+    "description": "OTROS SERVICIOS DE EXPENDIO DE COMIDAS NCP.",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 422,
+    "code": "55211",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE EXPENDIO DE BEBIDAS ALCOHOLICAS EN BARES Y CANTINAS",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 423,
+    "code": "55212",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE EXPENDIO DE BEBIDAS ALCOHOLICAS EN WHISKERIAS",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 424,
+    "code": "55213",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE EXPENDIO DE BEBIDAS ALCOHOLICAS EN QUINTAS Y CHICHERIAS",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 425,
+    "code": "55214",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE EXPENDIO DE BEBIDAS NO ALCOHOLICAS",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 426,
+    "code": "55215",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE HELADERIAS",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 427,
+    "code": "55216",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE EXPENDIO DE JUGOS ZUMOS Y ENSALADAS DE FRUTAS",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 428,
+    "code": "55217",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE EXPENDIO DE BEBIDAS EN ESTABLECIMIENTOS FIJOS O MOVILES",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 429,
+    "code": "55219",
+    "subcategory": "SERVICIO",
+    "description": "OTROS SERVICIOS DE EXPENDIO DE BEBIDAS NCP",
+    "category": "CIIU",
+    "nameActivity": "HOTELES Y RESTAURANTES"
+  },
+  {
+    "idParameter": 430,
+    "code": "60100",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSPORTE FERROVIARIO",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 431,
+    "code": "60211",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSPORTE AUTOMOTOR URBANO DE PASAJEROS",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 432,
+    "code": "60212",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSPORTE AUTOMOTOR SUBURBANO DE PASAJEROS",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 433,
+    "code": "60221",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ALQUILER DE AUTOMOTORES CON CONDUCTOR",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 434,
+    "code": "60222",
+    "subcategory": "SERVICIO",
+    "description": "OTROS SERVICIOS DE TRANSPORTE NO REGULAR DE PASAJEROS",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 435,
+    "code": "60230",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSPORTE AUTOMOTOR DE CARGA POR CARRETERA",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 436,
+    "code": "60300",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSPORTE POR TUBERIAS",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 437,
+    "code": "61100",
+    "subcategory": "SERVICIO",
+    "description": "TRANSPORTE MARITIMO Y DE CABOTAJE",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 438,
+    "code": "61200",
+    "subcategory": "SERVICIO",
+    "description": "TRANSPORTE POR VIAS DE NAVEGACION INTERIORES",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 439,
+    "code": "62101",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSPORTE AEREO REGULAR DE PASAJEROS",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 440,
+    "code": "62102",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSPORTE AEREO REGULAR DE CARGA",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 441,
+    "code": "62200",
+    "subcategory": "SERVICIO",
+    "description": "TRANSPORTE NO REGULAR POR VIA AEREA",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 442,
+    "code": "63010",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE MANIPULACION DE LA CARGA",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 443,
+    "code": "63020",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE ALMACENAMIENTO Y DEPOSITO",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 444,
+    "code": "63031",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE EXPLOTACION DE INFRAESTRUCTURA; PEAJES Y OTROS DERECHOS",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 445,
+    "code": "63032",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS COMPLEMENTARIOS PARA EL TRANSPORTE AEREO",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 446,
+    "code": "63033",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS COMPLEMENTARIOS PARA EL TRANSPORTE POR AGUA",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 447,
+    "code": "63041",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE AGENCIAS DE VIAJES",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 448,
+    "code": "63042",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS COMPLEMENTARIOS DE APOYO TURISTICO",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 449,
+    "code": "63090",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE APOYO Y LOGISTICA DE AGENCIAS PARA EL TRANSPORTE DE MERCADERIAS",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 450,
+    "code": "64110",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE CORREO NACIONAL",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 451,
+    "code": "64120",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE CORREO DISTINTA A LAS ACTIVIDADES DE CORREO NACIONAL",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 452,
+    "code": "64201",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE TRANSMISION DE DATOS Y MENSAJES",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 453,
+    "code": "64202",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSMISION DE RADIO Y TELEVISION",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 454,
+    "code": "64209",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE TRANSMISION DE SONIDO IMAGENES DATOS U OTRA INFORMACION NCP",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 455,
+    "code": "65110",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE LA BANCA CENTRAL",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 456,
+    "code": "65191",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE LAS ENTIDADES BANCARIAS",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 457,
+    "code": "65192",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE LAS CAJAS DE AHORRO Y PRESTAMO",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 458,
+    "code": "65193",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE LAS COOPERATIVAS DE AHORRO Y CREDITO",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 459,
+    "code": "65910",
+    "subcategory": "SERVICIO",
+    "description": "ARRENDAMIENTO FINANCIERO",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 460,
+    "code": "65920",
+    "subcategory": "SERVICIO",
+    "description": "OTROS SERVICIOS DE CREDITO",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 461,
+    "code": "65990",
+    "subcategory": "SERVICIO",
+    "description": "OTRO TIPO DE SERVICIOS DE INTERMEDIACION FINANCIERA NCP",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 462,
+    "code": "66010",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE PLANES DE SEGUROS DE VIDA",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 463,
+    "code": "66020",
+    "subcategory": "SERVICIO",
+    "description": "ADMINISTRACION DE FONDOS DE JUBILACIONES Y PENSIONES",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 464,
+    "code": "66030",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE OTROS PLANES DE SEGUROS EXCEPTO DE VIDA",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 465,
+    "code": "67110",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ADMINISTRACION DE MERCADOS FINANCIEROS",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 466,
+    "code": "67120",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS BURSATILES DE MEDIACION O POR CUENTA DE TERCEROS",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 467,
+    "code": "67191",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE CASAS Y AGENCIAS DE CAMBIO",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 468,
+    "code": "67199",
+    "subcategory": "SERVICIO",
+    "description": "OTROS SERVICIOS AUXILIARES DE LA INTERMEDIACION FINANCIERA NCP",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 469,
+    "code": "67201",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS AUXILIARES A LOS SERVICIOS DE SEGUROS Y DE ADMINISTRACION DE FONDOS DE JUBILACIONES Y PENSIONES",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 470,
+    "code": "67202",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS AUXILIARES A LOS SERVICIOS DE ADMINISTRACION DE FONDOS DE JUBILACIONES Y PENSIONES",
+    "category": "CIIU",
+    "nameActivity": "INTERMEDIACION FINANCIERA"
+  },
+  {
+    "idParameter": 471,
+    "code": "70100",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS INMOBILIARIOS REALIZADOS POR CUENTA PROPIA CON BIENES PROPIOS O ARRENDADOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 472,
+    "code": "70201",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS INMOBILIARIOS DE COMPRA VENTA Y ALQUILER",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 473,
+    "code": "70202",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ADMINISTRACION INMOBILIARIA DE BIENES INMUEBLES",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 474,
+    "code": "70203",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE PROMOCION Y ASESORAMIENTO EN MATERIA INMOBILIARIA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 475,
+    "code": "71110",
+    "subcategory": "SERVICIO",
+    "description": "ALQUILER DE EQUIPO DE TRANSPORTE POR VIA TERRESTRE SIN PERSONAL",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 476,
+    "code": "71120",
+    "subcategory": "SERVICIO",
+    "description": "ALQUILER DE EQUIPO DE TRANSPORTE POR VIA ACUATICA SIN PERSONAL",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 477,
+    "code": "71130",
+    "subcategory": "SERVICIO",
+    "description": "ALQUILER DE EQUIPO DE TRANSPORTE POR VIA AEREA SIN PERSONAL NI TRIPULACION",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 478,
+    "code": "71210",
+    "subcategory": "SERVICIO",
+    "description": "ALQUILER DE MAQUINARIA Y EQUIPO AGROPECUARIO SIN PERSONAL",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 479,
+    "code": "71220",
+    "subcategory": "SERVICIO",
+    "description": "ALQUILER DE MAQUINARIA Y EQUIPO DE CONSTRUCCION E INGENIERIA CIVIL SIN PERSONAL",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 480,
+    "code": "71230",
+    "subcategory": "SERVICIO",
+    "description": "ALQUILER DE MAQUINARIA Y EQUIPO DE OFICINA (INCLUSO COMPUTADORAS)",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 481,
+    "code": "71290",
+    "subcategory": "SERVICIO",
+    "description": "ALQUILER DE OTROS TIPOS DE MAQUINARIA Y EQUIPO SIN PERSONAL NCP",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 482,
+    "code": "71300",
+    "subcategory": "SERVICIO",
+    "description": "ALQUILER DE EFECTOS PERSONALES Y ENSERES DOMESTICOS NCP",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 483,
+    "code": "72100",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE CONSULTORES EN EQUIPO DE INFORMATICA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 484,
+    "code": "72200",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE CONSULTORES EN INFORMATICA Y SUMINISTRO DE PROGRAMAS DE INFORMATICA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 485,
+    "code": "72300",
+    "subcategory": "SERVICIO",
+    "description": "PROCESAMIENTO DE DATOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 486,
+    "code": "72400",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS RELACIONADOS CON BASES DE DATOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 487,
+    "code": "72500",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE MANTENIMIENTO Y REPARACION DE MAQUINARIA DE OFICINA CONTABILIDAD E INFORMATICA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 488,
+    "code": "72900",
+    "subcategory": "SERVICIO",
+    "description": "OTRAS ACTIVIDADES DE INFORMATICA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 489,
+    "code": "73101",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE INVESTIGACION Y DESARROLLO EN CIENCIAS NATURALES",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 490,
+    "code": "73102",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE INVESTIGACION Y DESARROLLO EN INGENIERIA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 491,
+    "code": "73200",
+    "subcategory": "SERVICIO",
+    "description": "INVESTIGACIONES Y DESARROLLO EXPERIMENTAL EN EL CAMPO DE LAS CIENCIAS SOCIALES Y LAS HUMANIDADES",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 492,
+    "code": "74110",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS JURIDICOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 493,
+    "code": "74120",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE CONTABILIDAD TENEDURIA DE LIBROS Y AUDITORIA; ASESORAMIENTO EN MATERIA DE IMPUESTOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 494,
+    "code": "74130",
+    "subcategory": "SERVICIO",
+    "description": "ESTUDIOS DE MERCADO Y REALIZACION DE ENCUESTAS DE OPINION PUBLICA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 495,
+    "code": "74140",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE ASESORAMIENTO ORIENTACION Y GESTION EMPRESARIAL",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 496,
+    "code": "74211",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ARQUITECTURA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 497,
+    "code": "74212",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE INGENIERIA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 498,
+    "code": "74213",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS GEOLOGICOS Y DE PROSPECCION MINERA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 499,
+    "code": "74214",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS GEOLOGICOS Y DE PROSPECCION PETROLERA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 500,
+    "code": "74219",
+    "subcategory": "SERVICIO",
+    "description": "OTROS SERVICIOS DE ACTIVIDADES TECNICAS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 501,
+    "code": "74220",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ENSAYOS Y ANALISIS TECNICOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 502,
+    "code": "74300",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE PUBLICIDAD",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 503,
+    "code": "74910",
+    "subcategory": "SERVICIO",
+    "description": "OBTENCION Y DOTACION DE PERSONAL",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 504,
+    "code": "74921",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE TRANSPORTE DE CAUDALES Y OBJETOS DE VALOR",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 505,
+    "code": "74922",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE INVESTIGACION Y SEGURIDAD PERSONAL",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 506,
+    "code": "74930",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE LIMPIEZA DE EDIFICIOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 507,
+    "code": "74940",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE FOTOGRAFIA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 508,
+    "code": "74950",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ENVASE Y EMPAQUE",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 509,
+    "code": "74960",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE FOTOCOPIAS IMPRESION HELIOGRAFICA Y OTRAS FORMAS DE REPRODUCCION",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 510,
+    "code": "74990",
+    "subcategory": "SERVICIO",
+    "description": "OTROS SERVICIOS EMPRESARIALES NCP",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS INMOBILIARIOS EMPRESARIALES Y DE ALQUILER"
+  },
+  {
+    "idParameter": 511,
+    "code": "75120",
+    "subcategory": "SERVICIO",
+    "description": "REGULACION DE LAS ACTIVIDADES DE ORGANISMOS QUE PRESTAN SERVICIOS SANITARIOS EDUCATIVOS CULTURALES Y OTROS SERVICIOS SOCIALES EXCEPTO SERVICIOS DE SEGURIDAD SOCIAL",
+    "category": "CIIU",
+    "nameActivity": "ADMINISTRACION PUBLICA DEFENSA Y SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+    "idParameter": 512,
+    "code": "75130",
+    "subcategory": "SERVICIO",
+    "description": "REGULACION Y FACILITACION DE LA ACTIVIDAD ECONOMICA",
+    "category": "CIIU",
+    "nameActivity": "ADMINISTRACION PUBLICA DEFENSA Y SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+    "idParameter": 513,
+    "code": "75140",
+    "subcategory": "SERVICIO",
+    "description": "ACTIVIDADES DE SERVICIOS AUXILIARES PARA LA ADMINISTRACION PUBLICA EN GENERAL",
+    "category": "CIIU",
+    "nameActivity": "ADMINISTRACION PUBLICA DEFENSA Y SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+    "idParameter": 514,
+    "code": "75210",
+    "subcategory": "SERVICIO",
+    "description": "RELACIONES EXTERIORES",
+    "category": "CIIU",
+    "nameActivity": "ADMINISTRACION PUBLICA DEFENSA Y SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+    "idParameter": 515,
+    "code": "75220",
+    "subcategory": "SERVICIO",
+    "description": "ACTIVIDADES DE DEFENSA",
+    "category": "CIIU",
+    "nameActivity": "ADMINISTRACION PUBLICA DEFENSA Y SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+    "idParameter": 516,
+    "code": "75231",
+    "subcategory": "SERVICIO",
+    "description": "ACTIVIDADES DE SERVICIOS JUDICIALES Y DE JUSTICIA",
+    "category": "CIIU",
+    "nameActivity": "ADMINISTRACION PUBLICA DEFENSA Y SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+    "idParameter": 517,
+    "code": "75232",
+    "subcategory": "SERVICIO",
+    "description": "ACTIVIDADES DE SERVICIOS DE ORDEN PUBLICO Y DE SEGURIDAD",
+    "category": "CIIU",
+    "nameActivity": "ADMINISTRACION PUBLICA DEFENSA Y SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+    "idParameter": 518,
+    "code": "75300",
+    "subcategory": "SERVICIO",
+    "description": "ACTIVIDADES DE PLANES DE SEGURIDAD SOCIAL DE AFILIACION OBLIGATORIA",
+    "category": "CIIU",
+    "nameActivity": "ADMINISTRACION PUBLICA DEFENSA Y SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+    "idParameter": 519,
+    "code": "80101",
+    "subcategory": "SERVICIO",
+    "description": "EDUCACION INICIAL",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 520,
+    "code": "80102",
+    "subcategory": "SERVICIO",
+    "description": "EDUCACION PRIMARIA",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 521,
+    "code": "80210",
+    "subcategory": "SERVICIO",
+    "description": "EDUCACION SECUNDARIA DE FORMACION GENERAL",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 522,
+    "code": "80220",
+    "subcategory": "SERVICIO",
+    "description": "EDUCACION SECUNDARIA DE FORMACION TECNICA Y PROFESIONAL",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 523,
+    "code": "80301",
+    "subcategory": "SERVICIO",
+    "description": "FORMACION SUPERIOR NO UNIVERSITARIA",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 524,
+    "code": "80302",
+    "subcategory": "SERVICIO",
+    "description": "EDUCACION SUPERIOR UNIVERSITARIA",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 525,
+    "code": "80303",
+    "subcategory": "SERVICIO",
+    "description": "EDUCACION SUPERIOR DE ESPECIALIZACION Y POSTGRADO",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 526,
+    "code": "80901",
+    "subcategory": "SERVICIO",
+    "description": "EDUCACION DE ADULTOS",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 527,
+    "code": "80902",
+    "subcategory": "SERVICIO",
+    "description": "ENSENANZA COMERCIAL CONTABLE Y SECRETARIADO",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 528,
+    "code": "80903",
+    "subcategory": "SERVICIO",
+    "description": "ENSENANZA DE ARTES",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 529,
+    "code": "80904",
+    "subcategory": "SERVICIO",
+    "description": "ENSENANZA PARA LA PRESTACION DE SERVICIOS (HOTELERIA REPOSTERIA CONFECCION PELUQUERIA ETC)",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 530,
+    "code": "80905",
+    "subcategory": "SERVICIO",
+    "description": "ENSENANZA PARA LA CONDUCCION DE AUTOMOTORES Y AVIONES",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 531,
+    "code": "80906",
+    "subcategory": "SERVICIO",
+    "description": "ENSENANZA DE IDIOMAS",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 532,
+    "code": "80907",
+    "subcategory": "SERVICIO",
+    "description": "ENSENANZA DE INFORMATICA Y COMPUTACION",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 533,
+    "code": "80908",
+    "subcategory": "SERVICIO",
+    "description": "ENSENANZA PARA PERSONAS DISCAPACITADAS",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 534,
+    "code": "80909",
+    "subcategory": "SERVICIO",
+    "description": "OTRAS ENSENANZAS NCP",
+    "category": "CIIU",
+    "nameActivity": "EDUCACION"
+  },
+  {
+    "idParameter": 535,
+    "code": "85110",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS HOSPITALARIOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 536,
+    "code": "85121",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE ATENCION MEDICA EN CLINICAS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 537,
+    "code": "85122",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE CONSULTAS MEDICAS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 538,
+    "code": "85123",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ODONTOLOGIA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 539,
+    "code": "85191",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE LABORATORIOS CLINICOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 540,
+    "code": "85192",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE CENTROS RADIOLOGICOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 541,
+    "code": "85193",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE CENTROS TERAPEUTICOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 542,
+    "code": "85199",
+    "subcategory": "SERVICIO",
+    "description": "OTROS SERVICIOS RELACIONADOS CON LA SALUD HUMANA NCP",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 543,
+    "code": "85200",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS VETERINARIOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 544,
+    "code": "85311",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ASISTENCIA SOCIAL A NINOS CON ALOJAMIENTO",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 545,
+    "code": "85312",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ASISTENCIA SOCIAL A JOVENES CON ALOJAMIENTO",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 546,
+    "code": "85313",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ASISTENCIA SOCIAL A ANCIANOS CON ALOJAMIENTO",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 547,
+    "code": "85314",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ASISTENCIA SOCIAL A PERSONAS DISCAPACITADAS CON ALOJAMIENTO",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 548,
+    "code": "85315",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ASISTENCIA SOCIAL EN CENTROS DE REHABILITACION",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 549,
+    "code": "85319",
+    "subcategory": "SERVICIO",
+    "description": "OTROS SERVICIOS DE ASISTENCIA SOCIAL CON ALOJAMIENTO NCP",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 550,
+    "code": "85321",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS SOCIALES A NINOS SIN ALOJAMIENTO",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 551,
+    "code": "85322",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS SOCIALES DE ORIENTACION Y ASESORAMIENTO SIN ALOJAMIENTO",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 552,
+    "code": "85323",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS SOCIALES DE ORIENTACION FAMILIAR",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 553,
+    "code": "85324",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS SOCIALES A PERSONAS DISCAPACITADAS SIN ALOJAMIENTO",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 554,
+    "code": "85325",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ASISTENCIA SOCIAL EN CENTROS DE REHABILITACION",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 555,
+    "code": "85329",
+    "subcategory": "SERVICIO",
+    "description": "OTROS SERVICIOS DE ASISTENCIA SOCIAL SIN ALOJAMIENTO NCP",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 556,
+    "code": "90001",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE DEPURACION DE AGUAS RESIDUALES Y ALCANTARILLADO Y CLOACAS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 557,
+    "code": "90002",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE LIMPIEZA DE VIAS PUBLICAS Y TRATAMIENTO DE DESECHOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 558,
+    "code": "91110",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ORGANIZACIONES EMPRESARIALES Y DE EMPLEADORES",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 559,
+    "code": "91120",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ORGANIZACIONES PROFESIONALES",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 560,
+    "code": "91200",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE SINDICATOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 561,
+    "code": "91910",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ORGANIZACIONES RELIGIOSAS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 562,
+    "code": "91920",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ORGANIZACIONES POLITICAS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 563,
+    "code": "91990",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE OTRAS ASOCIACIONES NCP",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 564,
+    "code": "92110",
+    "subcategory": "SERVICIO",
+    "description": "PRODUCCION Y DISTRIBUCION DE FILMES Y CINTAS DE VIDEO",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 565,
+    "code": "92120",
+    "subcategory": "SERVICIO",
+    "description": "EXHIBICION DE FILMES Y VIDEOCINTAS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 566,
+    "code": "92131",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE RADIO",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 567,
+    "code": "92132",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE PROGRAMAS DE TELEVISION",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 568,
+    "code": "92141",
+    "subcategory": "SERVICIO",
+    "description": "CREACION E INTERPRETACION ARTISTICA Y LITERARIA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 569,
+    "code": "92142",
+    "subcategory": "SERVICIO",
+    "description": "PRODUCCION DE ESPECTACULOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 570,
+    "code": "92143",
+    "subcategory": "SERVICIO",
+    "description": "OTRAS ACTIVIDADES RELACIONADAS CON EL ESPECTACULO",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 571,
+    "code": "92191",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE SALONES DE BAILE DISCOTECAS Y SIMILARES",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 572,
+    "code": "92199",
+    "subcategory": "SERVICIO",
+    "description": "OTROS SERVICIOS DE ENTRETENIMIENTO NCP",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 573,
+    "code": "92200",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE AGENCIAS DE NOTICIAS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 574,
+    "code": "92310",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE BIBLIOTECAS Y ARCHIVOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 575,
+    "code": "92320",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE MUSEOS Y PRESERVACION DE LUGARES Y EDIFICIOS HISTORICOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 576,
+    "code": "92330",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE JARDINES BOTANICOS Y ZOOLOGICOS Y DE PARQUES NACIONALES",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 577,
+    "code": "92411",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ORGANIZACION DIRECCION Y GESTION DE PRACTICAS DEPORTIVAS Y EXPLOTACION DE LAS INSTALACIONES",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 578,
+    "code": "92412",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS PRESTADOS POR ESCUELAS PROFESIONALES Y TECNICOS PARA LA REALIZACION DE PRACTICAS DEPORTIVAS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 579,
+    "code": "92491",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE ESPARCIMIENTO RELACIONADAS CON JUEGOS DE AZAR Y APUESTAS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 580,
+    "code": "92492",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE SALONES DE JUEGOS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 581,
+    "code": "92499",
+    "subcategory": "SERVICIO",
+    "description": "OTROS SERVICIOS DE ACTIVIDADES DE ESPARCIMIENTO NCP",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 582,
+    "code": "93010",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE LAVADO Y LIMPIEZA DE PRENDAS DE TELA Y DE PIEL INCLUSO LA LIMPIEZA EN SECO",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 583,
+    "code": "93020",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS DE PELUQUERIA Y OTROS TRATAMIENTOS DE BELLEZA",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 584,
+    "code": "93030",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIOS FUNERARIOS Y ACTIVIDADES CONEXAS",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 585,
+    "code": "93091",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO PARA EL MANTENIMIENTO FISICO-CORPORAL",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 586,
+    "code": "93099",
+    "subcategory": "SERVICIO",
+    "description": "OTROS SERVICIOS NCP",
+    "category": "CIIU",
+    "nameActivity": "SERVICIOS SOCIALES COMUNALES Y PERSONALES"
+  },
+  {
+    "idParameter": 587,
+    "code": "95000",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE HOGARES PRIVADOS QUE CONTRATAN SERVICIO DOMESTICO",
+    "category": "CIIU",
+    "nameActivity": "SERVICIO DE HOGARES PRIVADOS QUE CONTRATAN SERVICIO DOMESTICO"
+  },
+  {
+    "idParameter": 588,
+    "code": "98000",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE ORGANIZACIONES Y ORGANOS EXTRATERRITORIALES",
+    "category": "CIIU",
+    "nameActivity": "SERVICIO DE ORGANIZACIONES Y ORGANOS EXTRATERRITORIALES"
+  },
+  {
+    "idParameter": 589,
+    "code": "99001",
+    "subcategory": "SERVICIO",
+    "description": "JUBILADOS O RENTISTAS",
+    "category": "CIIU",
+    "nameActivity": "ACTIVIDADES ATIPICAS"
+  },
+  {
+    "idParameter": 590,
+    "code": "99002",
+    "subcategory": "SERVICIO",
+    "description": "ESTUDIANTES",
+    "category": "CIIU",
+    "nameActivity": "ACTIVIDADES ATIPICAS"
+  },
+  {
+    "idParameter": 591,
+    "code": "99003",
+    "subcategory": "SERVICIO",
+    "description": "AMAS DE CASA",
+    "category": "CIIU",
+    "nameActivity": "ACTIVIDADES ATIPICAS"
+  },
+  {
+    "idParameter": 592,
+    "code": "19110",
+    "subcategory": "PRODUCTIVO",
+    "description": "CURTIDO DE CUEROS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 593,
+    "code": "41002",
+    "subcategory": "PRODUCTIVO",
+    "description": "CAPTACIÓN, DEPURACIÓN Y DISTRIBUCIÓN DE AGUA DE FUENTES SUPERFICIALES",
+    "category": "CIIU",
+    "nameActivity": "PRODUCCION Y DISTRIBUCION DE ENERGIA ELECTRICA GAS Y AGUA"
+  },
+  {
+    "idParameter": 594,
+    "code": "00094",
+    "subcategory": "SERVICIO",
+    "description": "EMPLEADOS BCB",
+    "category": "CIIU",
+    "nameActivity": "ACTIVIDADES ATIPICAS"
+  },
+  {
+    "idParameter": 595,
+    "code": "00091",
+    "subcategory": "NO ESPECIFICA",
+    "description": "EMPLEADOS",
+    "category": "CIIU",
+    "nameActivity": "EMPLEADOS"
+  },
+  {
+    "idParameter": 596,
+    "code": "01112",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE OLEAGINOSAS                                      ",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 597,
+    "code": "01111",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE CEREALES",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 598,
+    "code": "01113",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVOS SACARINOS",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 599,
+    "code": "01119",
+    "subcategory": "PRODUCTIVO",
+    "description": "OTROS CULTIVOS NCP",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 600,
+    "code": "01122",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE HORT. DE FLOR Y FRUTO",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 601,
+    "code": "75110",
+    "subcategory": "SERVICIO",
+    "description": "ADMINISTRACION PUBLICA",
+    "category": "CIIU",
+    "nameActivity": "ADMINISTRACION PUBLICA DEFENSA Y SEGURIDAD SOCIAL OBLIGATORIA"
+  },
+  {
+    "idParameter": 602,
+    "code": "50103",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA DE VEHÍCULOS AUTOMOTORES ELÉCTRICOS E HÍBRIDOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 603,
+    "code": "52592",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MENOR DE MAQUINARIA AGRÍCOLA ELÉCTRICA E HÍBRIDA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 604,
+    "code": "51508",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA AL POR MAYOR DE MAQUINARIA AGRÍCOLA ELÉCTRICA E HÍBRIDA",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 605,
+    "code": "34400",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACIÓN DE VEHÍCULOS AUTOMOTORES ELÉCTRICOS E HÍBRIDOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 606,
+    "code": "31600",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACIÓN DE MAQUINARIA AGRÍCOLA ELÉCTRICA E HÍBRIDA EN TERRITORIO NACIONAL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 607,
+    "code": "34500",
+    "subcategory": "PRODUCTIVO",
+    "description": "ENSAMBLAJE DE VEHÍCULOS AUTOMOTORES ELÉCTRICOS E HÍBRIDOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 608,
+    "code": "31700",
+    "subcategory": "PRODUCTIVO",
+    "description": "ENSAMBLAJE DE MAQUINARIA AGRÍCOLA ELÉCTRICA E HÍBRIDA EN TERRITORIO NACIONAL",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 609,
+    "code": "01114",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE PLANTAS PARA LA OBTENCION DE FIBRAS",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 610,
+    "code": "01115",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO FORRAJERO (PARA EL PASTOREO O LA HENEFICACION, FORRAJE VERDE O ENSILAJE)",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 611,
+    "code": "01121",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE HORTALIZAS DE RAIZ Y TUBERCULO",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 612,
+    "code": "01123",
+    "subcategory": "PRODUCTIVO",
+    "description": "CULTIVO DE HORTALIZAS DE HOJA",
+    "category": "CIIU",
+    "nameActivity": "AGRICULTURA Y GANADERIA"
+  },
+  {
+    "idParameter": 613,
+    "code": "13203",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCIÓN DE ORO A GRAN ESCALA",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 614,
+    "code": "13204 ",
+    "subcategory": "PRODUCTIVO",
+    "description": "EXTRACCIÓN DE ORO A TRAVÉS DE LA MINERÍA ARTESANAL Y DE PEQUEÑA ESCALA",
+    "category": "CIIU",
+    "nameActivity": "MINERALES METALICOS Y NO METALICOS"
+  },
+  {
+    "idParameter": 615,
+    "code": "34600",
+    "subcategory": "PRODUCTIVO",
+    "description": "FABRICACION DE VEHICULOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 616,
+    "code": "34700",
+    "subcategory": "PRODUCTIVO",
+    "description": "ENSAMBLAJE DE VEHICULOS",
+    "category": "CIIU",
+    "nameActivity": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "idParameter": 617,
+    "code": "50104",
+    "subcategory": "COMERCIAL",
+    "description": "VENTA DE VEHICULOS",
+    "category": "CIIU",
+    "nameActivity": "VENTA AL POR MAYOR Y MENOR"
+  },
+  {
+    "idParameter": 618,
+    "code": "60401",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSPORTE AUTOMOTOR, PARA LA ADQUISICION DE VEHICULO",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 619,
+    "code": "60402",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSPORTE AUTOMOTOR, PARA SUSTITUCION DE VEHICULO",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 620,
+    "code": "60403",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSPORTE AUTOMOTOR, PARA REPARACION INTEGRAL DEL VEHICULO PARA LA PRESTACION DEL SERVICIO",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 621,
+    "code": "60404",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSPORTE AUTOMOTOR, PARA REPOTENCIACION DEL VEHICULO PARA LA PRESTACION DEL SERVICIO",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 622,
+    "code": "60405",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSPORTE AUTOMOTOR, PARA ADQUISICION DE MOTORES",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  },
+  {
+    "idParameter": 623,
+    "code": "60406",
+    "subcategory": "SERVICIO",
+    "description": "SERVICIO DE TRANSPORTE AUTOMOTOR, PARA EQUIPAMIENTO NECESARIO PARA LA PRESTACION DEL SERVICIO",
+    "category": "CIIU",
+    "nameActivity": "TRANSPORTE ALMACENAMIENTO Y COMUNICACIONES"
+  }
+]
