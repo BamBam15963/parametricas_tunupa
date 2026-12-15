@@ -1,9 +1,3 @@
 {
-  "version": 2,
-  "functions": {
-    "api/v1/CoreRubicon/ParametricInfocliente.js": {
-      "runtime": "nodejs20.x",
-      "includeFiles": "data/parametric_info.json"
-    }
-  }
+  "version": 2
 }
