@@ -14,20 +14,28 @@ module.exports = (req, res) => {
 
   if (req.method !== "POST") {
     res.setHeader("Allow", "POST, OPTIONS");
+
     return res.status(405).json({
-      status: "error",
-      message: "Method Not Allowed. Use POST."
+      data: null,
+      message: "Method Not Allowed. Use POST.",
+      success: false,
+      code: 405
     });
   }
 
   try {
-    // Vercel parses application/json automatically. An empty object is valid.
     const body = req.body;
-    if (body !== undefined && body !== null &&
-        (typeof body !== "object" || Array.isArray(body))) {
+
+    if (
+      body !== undefined &&
+      body !== null &&
+      (typeof body !== "object" || Array.isArray(body))
+    ) {
       return res.status(400).json({
-        status: "error",
-        message: "El body debe ser un objeto JSON; se acepta {}."
+        data: null,
+        message: "El body debe ser un objeto JSON; se acepta {}.",
+        success: false,
+        code: 400
       });
     }
 
@@ -35,16 +43,20 @@ module.exports = (req, res) => {
     const data = JSON.parse(raw);
 
     return res.status(200).json({
-      status: "success",
-      total: data.length,
-      data
+      data,
+      message: "Process executed correctly",
+      success: true,
+      code: 200
     });
+
   } catch (error) {
     console.error("Error al consultar el catálogo CIIU:", error);
+
     return res.status(500).json({
-      status: "error",
+      data: null,
       message: "No fue posible consultar el catálogo CIIU.",
-      detail: process.env.NODE_ENV === "development" ? error.message : undefined
+      success: false,
+      code: 500
     });
   }
 };
