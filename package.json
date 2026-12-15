@@ -1,0 +1,12 @@
+{
+  "name": "proyecto-parametric-infocliente",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API serverless para consultar el cat\u00e1logo de par\u00e1metros CIIU.",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
